@@ -41,9 +41,8 @@ kotlinxCollectionsImmutable = "0.5.2"
 kotlinxSerialization = "1.13.0"
 ksp = "2.3.14"
 mockk = "1.14.13"
-protobufKotlinLite = "4.36.2"
 protobufPlugin = "0.10.1"
-protobufProtoc = "4.37.0"
+protobuf = "4.37.0"
 snapper = "0.3.0"
 timber = "5.0.1"
 turbine = "1.2.1"
@@ -121,8 +120,8 @@ kotlinx-serialization = { module = "org.jetbrains.kotlinx:kotlinx-serialization-
 mockk = { module = "io.mockk:mockk", version.ref = "mockk" }
 mockk-android = { module = "io.mockk:mockk-android", version.ref = "mockk" }
 
-protobuf-kotlin-lite = { group = "com.google.protobuf", name = "protobuf-kotlin-lite", version.ref = "protobufKotlinLite" }
-protobuf-protoc = { module = "com.google.protobuf:protoc", version.ref = "protobufProtoc" }
+protobuf-kotlin-lite = { group = "com.google.protobuf", name = "protobuf-kotlin-lite", version.ref = "protobuf" }
+protobuf-protoc = { module = "com.google.protobuf:protoc", version.ref = "protobuf" }
 
 snapper = { group = "dev.chrisbanes.snapper", name = "snapper", version.ref = "snapper"}
 
